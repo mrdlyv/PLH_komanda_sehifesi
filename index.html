@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROBIZ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">PROBIZ</a>
+    </div>
+</nav>
+
+<section class="team-section py-5 mt-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5 text-dark">The Leadership Team</h2>
+        
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="cena.png" alt="John Cena">
+                    </div>
+                    <h5 class="fw-bold mt-3">John Cena</h5>
+                    <p class="role">WWE Legend & Actor</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">16 qat dünya çempionu, motivasiya ustadı və xeyriyyəçi. "Never Give Up" fəlsəfəsinin yaradıcısı.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="jackson.jpg" alt="Michael Jackson">
+                    </div>
+                    <h5 class="fw-bold mt-3">Michael Jackson</h5>
+                    <p class="role">King of Pop</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">Popun kralı. Musiqi, rəqs və dünya pop mədəniyyətini dəyişdirən vizioner sənətçi.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="trump.jpg" alt="Donald Trump">
+                    </div>
+                    <h5 class="fw-bold mt-3">Donald Trump</h5>
+                    <p class="role">Businessman & 45th US President</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">ABŞ-ın 45-ci prezidenti və milyarder iş adamı. Qlobal biznes və rəhbərlik mütəxəssisi.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="rock.jpg" alt="Dwayne Johnson">
+                    </div>
+                    <h5 class="fw-bold mt-3">Dwayne Johnson</h5>
+                    <p class="role">Professional Wrestler & Actor</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">"The Rock". Fiziki intizam, Hollivud ulduzu və dünyanın ən güclü fərdi brendlərindən biri.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="obama.jpg" alt="Barack Obama">
+                    </div>
+                    <h5 class="fw-bold mt-3">Barack Obama</h5>
+                    <p class="role">44th US President</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">ABŞ-ın 44-cü prezidenti. Qlobal diplomatiya, natiqlik sənəti və strateji məsləhətçi.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="musk.jpg" alt="Elon Musk">
+                    </div>
+                    <h5 class="fw-bold mt-3">Elon Musk</h5>
+                    <p class="role">CEO of Tesla & SpaceX</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">Tesla və SpaceX-in rəhbəri. Süni intellekt, kosmosun fəthi və gələcəyin texnologiyaları lideri.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="ronaldo.jpg" alt="Cristiano Ronaldo">
+                    </div>
+                    <h5 class="fw-bold mt-3">C. Ronaldo</h5>
+                    <p class="role">Professional Footballer</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">Futbol tarixinin ən yaxşı oyunçularından biri. Maksimum performans və iş etikası üzrə qlobal nümunə.</div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="team-card text-center">
+                    <div class="img-container">
+                        <img src="swift.jpg" alt="Taylor Swift">
+                    </div>
+                    <h5 class="fw-bold mt-3">Taylor Swift</h5>
+                    <p class="role">Singer & Songwriter</p>
+                    <button class="btn-info-toggle" onclick="toggleDesc(this)">Məlumat</button>
+                    <div class="extra-info">Musiqi sənayesinin ən güclü qadın lideri. Brend sadiqliyi və qlobal marketinq dahisi.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
