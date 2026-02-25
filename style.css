@@ -14,7 +14,6 @@ body {
     background-color: var(--plh-base);
     padding: 15px 0;
 }
-
 .navbar-brand { color: white !important; letter-spacing: 1px; }
 .navbar-brand span { color: var(--plh-cyan); }
 
@@ -26,15 +25,12 @@ body {
     transition: 0.4s ease;
     border: 1px solid rgba(0,0,0,0.02);
 }
-
 .team-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 15px 35px rgba(41, 169, 189, 0.15);
 }
-
 .img-container {
-    width: 130px;
-    height: 130px;
+    width: 130px; height: 130px;
     margin: 0 auto;
     border-radius: 50%;
     overflow: hidden;
@@ -42,58 +38,65 @@ body {
     border: 3px solid transparent;
     transition: 0.3s;
 }
-
-.team-card:hover .img-container {
-    border-color: var(--plh-cyan);
-}
-
-.img-container img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
+.team-card:hover .img-container { border-color: var(--plh-cyan); }
+.img-container img { width: 100%; height: 100%; object-fit: cover; }
 
 .role {
     font-size: 0.75rem;
     color: var(--plh-cyan);
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1px;
     margin-top: 5px;
 }
 
 .btn-info-toggle {
     background-color: var(--plh-base);
-    color: white;
-    border: none;
-    padding: 8px 25px;
-    border-radius: 50px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-top: 15px;
-    cursor: pointer;
-    transition: 0.3s;
+    color: white; border: none; padding: 8px 25px;
+    border-radius: 50px; font-size: 0.85rem; font-weight: 600;
+    margin-top: 15px; cursor: pointer; transition: 0.3s;
 }
+.btn-info-toggle:hover { background-color: var(--plh-cyan); }
 
-.btn-info-toggle:hover {
-    background-color: var(--plh-cyan);
-    box-shadow: 0 5px 15px rgba(41, 169, 189, 0.3);
-}
-
-/* Məlumat hissəsinin animasiyası */
 .extra-info {
-    max-height: 0;
-    overflow: hidden;
+    max-height: 0; overflow: hidden;
     transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    font-size: 0.85rem;
-    color: #666;
-    margin-top: 0;
-    padding: 0 10px;
-    line-height: 1.5;
+    font-size: 0.85rem; color: #666; margin-top: 0;
 }
+.extra-info.active { max-height: 150px; margin-top: 15px; padding-bottom: 10px; }
 
-.extra-info.active {
-    max-height: 150px; /* Mətnin ölçüsünə görə avtomatik artır */
-    margin-top: 15px;
-    padding-bottom: 10px;
+/* FOOTER */
+.footer-section { background: var(--plh-base); color: #fff; margin-top: 80px; }
+.footer-cta { border-bottom: 1px solid rgba(255,255,255,0.1); }
+.single-cta i { color: var(--plh-cyan); font-size: 24px; }
+.cta-text h4 { font-size: 18px; margin: 0; color: white; }
+.cta-text span { color: #aeb4b6; font-size: 14px; }
+
+.footer-logo h2 span { color: var(--plh-cyan); }
+.footer-text p { color: #aeb4b6; font-size: 14px; line-height: 1.6; }
+
+.footer-social-icon i {
+    width: 35px; height: 35px; line-height: 35px; text-align: center;
+    border-radius: 50%; color: #fff; margin-right: 10px; transition: 0.3s;
 }
+.facebook-bg { background: #3B5998; }
+.linkedin-bg { background: #0077b5; }
+.instagram-bg { background: #e4405f; }
+
+.footer-widget-heading h3 { font-size: 20px; margin-bottom: 30px; position: relative; color: white; }
+.footer-widget-heading h3::before {
+    content: ""; position: absolute; left: 0; bottom: -10px;
+    height: 2px; width: 40px; background: var(--plh-cyan);
+}
+.footer-widget ul li a { color: #aeb4b6; text-decoration: none; font-size: 14px; transition: 0.3s; }
+.footer-widget ul li a:hover { color: var(--plh-cyan); padding-left: 5px; }
+
+.subscribe-form { position: relative; }
+.subscribe-form input {
+    width: 100%; padding: 12px; background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1); color: #fff; border-radius: 5px;
+}
+.subscribe-form button {
+    position: absolute; right: 0; top: 0; background: var(--plh-cyan);
+    border: none; padding: 12px 20px; border-radius: 0 5px 5px 0; color: #fff;
+}
+.copyright-area { background: rgba(0,0,0,0.2); }
